@@ -127,7 +127,7 @@ class _WebWrapperState extends State<WebWrapper> {
                 javaScriptEnabled: true,
                 domStorageEnabled: true,
                 databaseEnabled: true,
-                useShouldOverrideUrlLoading: true,
+                useShouldOverrideUrlLoading: false,
                 mediaPlaybackRequiresUserGesture: false,
                 allowFileAccessFromFileURLs: true,
                 allowUniversalAccessFromFileURLs: true,

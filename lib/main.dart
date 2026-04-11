@@ -1,3 +1,4 @@
+import 'dart:collection';
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -137,6 +138,12 @@ class _WebWrapperState extends State<WebWrapper> {
                 supportMultipleWindows: false,
                 javaScriptCanOpenWindowsAutomatically: false,
               ),
+              initialUserScripts: UnmodifiableListView<UserScript>([
+                UserScript(
+                  source: _biometricBridgeJS,
+                  injectionTime: UserScriptInjectionTime.AT_DOCUMENT_START,
+                )
+              ]),
               onWebViewCreated: (controller) {
                 webViewController = controller;
 
